@@ -10,11 +10,13 @@
             "Level": "error"
         }
     },{
-        "Type": "sing",
-        "Log": {
-            "Level": "error",
-            "Timestamp": true
-        },
+        "Type": "sing", 
+        "Log": { 
+            "level": "info", 
+            "timestamp": true, 
+            "output": "/etc/V2bX/core-sing.log", 
+            "disabled": false 
+        }, 
         "NTP": {
             "Enable": false,
             "Server": "time.apple.com",
